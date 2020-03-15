@@ -15,7 +15,7 @@ Tuples are, generally speaking, basic collections of values of various data. Unl
 
 ## Practical use
 
-You may use tuples to return arithmetical average, for that instance.
+You may use tuples to return arithmetic average, for that instance.
 
 ```fsharp
 let avg(a, b, c, d, e, f) =
