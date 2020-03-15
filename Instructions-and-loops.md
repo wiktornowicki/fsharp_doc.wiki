@@ -71,7 +71,7 @@ The very same code can be written in these two ways:
 for (n:int = 0 to (arrayID.Length - 1)) do
     //code
 
-for (n:int = (arrayID.Length - 1) to 0) do
+for (n:int = (arrayID.Length - 1) downto 0) do
     //code
 ```
 
