@@ -6,7 +6,7 @@ Of course, as a purely mathematical-functional language, and generally computer 
 
 The most common operators are as follows: + (addition), - (substraction), * (multiplication), / (division), % (modulus), ** (powering).
 
-Of course, these are used for standard arithmetical calculations. We have some more complex operators.
+Of course, these are used for standard arithmetic calculations. We have some more complex operators.
 
 ## Comparison operators
 
